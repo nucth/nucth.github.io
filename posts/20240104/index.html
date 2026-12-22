@@ -1,0 +1,75 @@
+<!doctype html><html class=no-js lang=en><head><meta charset=UTF-8><meta name=viewport content="width=device-width,initial-scale=1"><title>LaTeX 写作的一些常用配置 - 山水牧人</title><script>(function(e,t){e[t]=e[t].replace("no-js","js")})(document.documentElement,"className")</script><meta name=description content><meta property="og:url" content="https://nucth.github.io/posts/20240104/"><meta property="og:site_name" content="山水牧人"><meta property="og:title" content="LaTeX 写作的一些常用配置"><meta property="og:description" content="1. Acrobatics %-- 章节标题非纯文本引起的书签问题 \texorpdfstring{$^3$}{3}He %-- 页码计数形式 \pagenumbering{计数形式} % 不仅设置计数形式，还将当前页码设置为1 % alph a、b、c、…… % Alph A、B、C、…… % arabic 1、2、3、…… % roman ⅰ、ⅱ、ⅲ、…… % Roman Ⅰ、Ⅱ、Ⅲ、…… %-- 文献引用 \bibliographystyle{unsrt} \bibliography{apps/reference} % plain 按字母的顺序排列，比较次序为作者、年度和标题. % unsrt 样式同 plain，只是按照引用的先后排序. % alpha 用作者名首字母+年份后两位作标号，以字母顺序排序. % abbrv 类似 plain，将月份全拼改为缩写，更显紧凑. % ieeetr 国际电气电子工程师协会期刊样式. % acm 美国计算机学会期刊样式. % siam 美国工业和应用数学学会期刊样式. % apalike 美国心理学学会期刊样式. %-- 把 chapter/section 加入目录但不编号 \addcontentsline{toc}{chapter}{preface} %-- 解决参考文献中网址断行问题 \usepackage{url} \def\UrlBreaks{\do\A\do\B\do\C\do\D\do\E\do\F\do\G\do\H\do\I\do\J% \do\K\do\L\do\M\do\N\do\O\do\P\do\Q\do\R\do\S\do\T\do\U\do\V% \do\W\do\X\do\Y\do\Z\do\[\do\\\do\]\do\^\do\_\do\`\do\a\do\b% \do\c\do\d\do\e\do\f\do\g\do\h\do\i\do\j\do\k\do\l\do\m\do\n% \do\o\do\p\do\q\do\r\do\s\do\t\do\u\do\v\do\w\do\x\do\y\do\z% \do\.\do\@\do\\\do\/\do\!\do\_\do\|\do\;\do\>\do\]\do\)\do\,% \do\0\do\1\do\2\do\3\do\4\do\5\do\6\do\7\do\8\do\9% \do\?\do\'\do+\do\=\do\#}"><meta property="og:locale" content="zh_cn"><meta property="og:type" content="article"><meta property="article:section" content="posts"><meta property="article:published_time" content="2024-01-04T18:14:07+08:00"><meta property="article:modified_time" content="2024-01-04T18:14:07+08:00"><meta property="article:tag" content="Coding"><link rel=stylesheet href=/css/style.css><link rel=stylesheet href=/css/custom.css><link rel="shortcut icon" href=https://img.qwps.cn/748917072_058fbcbf88f34decfed875c072cac0db></head><body class=body><div class="container container--outer"><header class=header><div class="container header__container"><div class=logo><a class=logo__link href=/ title=山水牧人 rel=home><div class="logo__item logo__text"><div class=logo__title>山水牧人</div><div class=logo__tagline>滄浪之水清兮，可以濯吾纓；滄浪之水濁兮，可以濯吾足。</div></div></a></div><nav class=menu><button class=menu__btn aria-haspopup=true aria-expanded=false tabindex=0>
+<span class=menu__btn-title tabindex=-1>菜单</span></button><ul class=menu__list><li class=menu__item><a class=menu__link href=/><span class=menu__text>Home</span></a></li><li class=menu__item><a class=menu__link href=/menu/archives><span class=menu__text>Archives</span></a></li><li class=menu__item><a class=menu__link href=/menu/links><span class=menu__text>Links</span></a></li><li class=menu__item><a class=menu__link href=/menu/about><span class=menu__text>About</span></a></li></ul></nav></div></header><div class="wrapper flex"><div class=primary><main class=main role=main><article class=post><header class=post__header><h1 class=post__title>LaTeX 写作的一些常用配置</h1><div class="post__meta meta"><div class="meta__item-author meta__item"><svg class="meta__icon icon icon-author" width="16" height="16" viewBox="0 0 16 16"><path d="M8 1c2 0 3.5 2 3.5 4.5S10 9 10 9c3 1 4 2 4 6H2c0-4 1-5 4-6 0 0-1.5-1-1.5-3.5S6 1 8 1"/></svg><span class=meta__text>山水牧人</span></div><div class="meta__item-datetime meta__item"><svg class="meta__icon icon icon-time" width="16" height="14" viewBox="0 0 30 28"><path d="M15 0a14 14 0 110 28 1 1 0 010-28m0 3a3 3 0 100 22 3 3 0 000-22m1 4h-2v8.4l6.8 4.4L22 18l-6-3.8z"/></svg><time class=meta__text datetime=2024-01-04T18:14:07+08:00>January 04, 2024</time></div><div class="meta__item-categories meta__item"><svg class="meta__icon icon icon-category" width="16" height="16" viewBox="0 0 16 16"><path d="m7 2 1 2h8v11H0V2z"/></svg><span class=meta__text><a class=meta__link href=/categories/%E8%AE%A1%E7%AE%97%E6%9C%BA/ rel=category>计算机</a></span></div></div></header><div class="content post__content clearfix"><h3 id=1-acrobatics>1. Acrobatics</h3><div class=highlight><pre tabindex=0 style=color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none><code class=language-latex data-lang=latex><span style=display:flex><span><span style=color:#75715e>%-- 章节标题非纯文本引起的书签问题
+</span></span></span><span style=display:flex><span><span style=color:#66d9ef>\texorpdfstring</span>{<span style=color:#e6db74>$</span>^<span style=color:#ae81ff>3</span><span style=color:#e6db74>$</span>}{3}He
+</span></span><span style=display:flex><span>
+</span></span><span style=display:flex><span><span style=color:#75715e>%-- 页码计数形式
+</span></span></span><span style=display:flex><span><span style=color:#66d9ef>\pagenumbering</span>{计数形式}    <span style=color:#75715e>% 不仅设置计数形式，还将当前页码设置为1
+</span></span></span><span style=display:flex><span><span style=color:#75715e>% alph    a、b、c、……
+</span></span></span><span style=display:flex><span><span style=color:#75715e>% Alph    A、B、C、……
+</span></span></span><span style=display:flex><span><span style=color:#75715e>% arabic  1、2、3、……
+</span></span></span><span style=display:flex><span><span style=color:#75715e>% roman   ⅰ、ⅱ、ⅲ、……
+</span></span></span><span style=display:flex><span><span style=color:#75715e>% Roman   Ⅰ、Ⅱ、Ⅲ、……
+</span></span></span><span style=display:flex><span>
+</span></span><span style=display:flex><span><span style=color:#75715e>%-- 文献引用
+</span></span></span><span style=display:flex><span><span style=color:#66d9ef>\bibliographystyle</span>{unsrt}
+</span></span><span style=display:flex><span><span style=color:#66d9ef>\bibliography</span>{apps/reference}
+</span></span><span style=display:flex><span><span style=color:#75715e>% plain   按字母的顺序排列，比较次序为作者、年度和标题.
+</span></span></span><span style=display:flex><span><span style=color:#75715e>% unsrt   样式同 plain，只是按照引用的先后排序.
+</span></span></span><span style=display:flex><span><span style=color:#75715e>% alpha   用作者名首字母+年份后两位作标号，以字母顺序排序.
+</span></span></span><span style=display:flex><span><span style=color:#75715e>% abbrv   类似 plain，将月份全拼改为缩写，更显紧凑.
+</span></span></span><span style=display:flex><span><span style=color:#75715e>% ieeetr  国际电气电子工程师协会期刊样式.
+</span></span></span><span style=display:flex><span><span style=color:#75715e>% acm     美国计算机学会期刊样式.
+</span></span></span><span style=display:flex><span><span style=color:#75715e>% siam    美国工业和应用数学学会期刊样式.
+</span></span></span><span style=display:flex><span><span style=color:#75715e>% apalike 美国心理学学会期刊样式.
+</span></span></span><span style=display:flex><span>
+</span></span><span style=display:flex><span><span style=color:#75715e>%-- 把 chapter/section 加入目录但不编号
+</span></span></span><span style=display:flex><span><span style=color:#66d9ef>\addcontentsline</span>{toc}{chapter}{preface}
+</span></span><span style=display:flex><span>
+</span></span><span style=display:flex><span><span style=color:#75715e>%-- 解决参考文献中网址断行问题
+</span></span></span><span style=display:flex><span><span style=color:#66d9ef>\usepackage</span>{url}
+</span></span><span style=display:flex><span><span style=color:#66d9ef>\def\UrlBreaks</span>{<span style=color:#66d9ef>\do\A\do\B\do\C\do\D\do\E\do\F\do\G\do\H\do\I\do\J</span><span style=color:#75715e>%
+</span></span></span><span style=display:flex><span><span style=color:#66d9ef>\do\K\do\L\do\M\do\N\do\O\do\P\do\Q\do\R\do\S\do\T\do\U\do\V</span><span style=color:#75715e>%
+</span></span></span><span style=display:flex><span><span style=color:#66d9ef>\do\W\do\X\do\Y\do\Z\do</span><span style=color:#e6db74>\[</span>\do\\\do<span style=color:#e6db74>\]</span><span style=color:#66d9ef>\do\^\do\_\do\`\do\a\do\b</span><span style=color:#75715e>%
+</span></span></span><span style=display:flex><span><span style=color:#66d9ef>\do\c\do\d\do\e\do\f\do\g\do\h\do\i\do\j\do\k\do\l\do\m\do\n</span><span style=color:#75715e>%
+</span></span></span><span style=display:flex><span><span style=color:#66d9ef>\do\o\do\p\do\q\do\r\do\s\do\t\do\u\do\v\do\w\do\x\do\y\do\z</span><span style=color:#75715e>%
+</span></span></span><span style=display:flex><span><span style=color:#66d9ef>\do\.\do\@\do\\\do\/\do\!\do\_\do\|\do\;\do\&gt;\do\]\do\)\do\,</span><span style=color:#75715e>%
+</span></span></span><span style=display:flex><span><span style=color:#66d9ef>\do\0\do\1\do\2\do\3\do\4\do\5\do\6\do\7\do\8\do\9</span><span style=color:#75715e>%
+</span></span></span><span style=display:flex><span><span style=color:#66d9ef>\do\?\do\&#39;\do</span>+<span style=color:#66d9ef>\do\=\do\#</span>}
+</span></span></code></pre></div><p><img src=https://static.023010.xyz/2024/specialsymbols2.png alt=pic1></p><blockquote><p><strong><a href=https://www.bibtex.org/SpecialSymbols/>FIG</a></strong>: Special Symbols and escapes</p></blockquote><h3 id=2-beamer>2. Beamer</h3><div class=highlight><pre tabindex=0 style=color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none><code class=language-latex data-lang=latex><span style=display:flex><span><span style=color:#75715e>%-- preamble
+</span></span></span><span style=display:flex><span><span style=color:#66d9ef>\setbeamercovered</span>{dynamic}        <span style=color:#75715e>% translucent when using pause
+</span></span></span><span style=display:flex><span><span style=color:#66d9ef>\usefonttheme</span><span style=color:#a6e22e>[onlymath]</span>{serif}    <span style=color:#75715e>% using serif font in math mode
+</span></span></span><span style=display:flex><span>
+</span></span><span style=display:flex><span><span style=color:#75715e>%-- document
+</span></span></span><span style=display:flex><span><span style=color:#66d9ef>\pgfsetfillopacity</span>{0.2}{xxx}      <span style=color:#75715e>% set transparent object
+</span></span></span></code></pre></div><h3 id=3-premable>3. Premable</h3><div class=highlight><pre tabindex=0 style=color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none><code class=language-latex data-lang=latex><span style=display:flex><span><span style=color:#66d9ef>\RequirePackage</span>{pdfpages} <span style=color:#75715e>% 调用 \includepdf[pages=-]{xxx.pdf} 插入 pdf 文件
+</span></span></span><span style=display:flex><span><span style=color:#66d9ef>\RequirePackage</span>{colortbl} <span style=color:#75715e>% 调用彩色表格宏包 colortbl
+</span></span></span><span style=display:flex><span><span style=color:#66d9ef>\RequirePackage</span>{bbold}    <span style=color:#75715e>% 调用空心数字宏包 bbold
+</span></span></span><span style=display:flex><span><span style=color:#66d9ef>\RequirePackage</span>{kvoptions}
+</span></span><span style=display:flex><span><span style=color:#66d9ef>\RequirePackage</span>{etoolbox}
+</span></span><span style=display:flex><span><span style=color:#66d9ef>\RequirePackage</span>{ulem}
+</span></span><span style=display:flex><span><span style=color:#66d9ef>\RequirePackage</span>{xeCJKfntef}
+</span></span><span style=display:flex><span><span style=color:#66d9ef>\RequirePackage</span>{makecell}
+</span></span><span style=display:flex><span><span style=color:#66d9ef>\RequirePackage</span>{emptypage}
+</span></span><span style=display:flex><span><span style=color:#66d9ef>\RequirePackage</span>{makecell}
+</span></span><span style=display:flex><span><span style=color:#66d9ef>\RequirePackage</span>{amsmath, amsfonts, amssymb, bm}
+</span></span><span style=display:flex><span>
+</span></span><span style=display:flex><span><span style=color:#66d9ef>\RequirePackage</span>{geometry}
+</span></span><span style=display:flex><span><span style=color:#75715e>%\geometry{top=2.54cm, bottom=2.54cm, left=3.18cm, right=3.18cm}
+</span></span></span><span style=display:flex><span><span style=color:#66d9ef>\geometry</span>{vscale=0.80}
+</span></span><span style=display:flex><span>
+</span></span><span style=display:flex><span><span style=color:#66d9ef>\usepackage</span><span style=color:#a6e22e>[pagebackref]</span>{hyperref}    <span style=color:#75715e>% pagebackref需提前设置
+</span></span></span><span style=display:flex><span><span style=color:#66d9ef>\hypersetup</span>{
+</span></span><span style=display:flex><span>    breaklinks,
+</span></span><span style=display:flex><span>    linktocpage,
+</span></span><span style=display:flex><span>    unicode,
+</span></span><span style=display:flex><span>    colorlinks,
+</span></span><span style=display:flex><span>    pdfauthor=Wangfy Fang-Yuan,
+</span></span><span style=display:flex><span>    pdftitle=Research Note Book,
+</span></span><span style=display:flex><span>    pdfsubject=Research Note Book,
+</span></span><span style=display:flex><span>    pdfkeywords=Fission; imQMD; Machine Learning
+</span></span><span style=display:flex><span>}
+</span></span><span style=display:flex><span>
+</span></span><span style=display:flex><span><span style=color:#66d9ef>\widowpenalty</span>=450
+</span></span><span style=display:flex><span><span style=color:#66d9ef>\clubpenalty</span>=450
+</span></span></code></pre></div></div><footer class=post__footer><div class="post__tags tags clearfix"><svg class="tags__badge icon icon-tag" width="16" height="16" viewBox="0 0 32 32"><path d="M4 0h8s2 0 4 2l15 15s2 2 0 4L21 31s-2 2-4 0L2 16s-2-2-2-4V3s0-3 4-3m3 10a3 3 0 000-6 3 3 0 000 6"/></svg><ul class=tags__list><li class=tags__item><a class="tags__link btn" href=/tags/coding/ rel=tag>coding</a></li></ul></div></footer></article></main><nav class="pager flex"><div class="pager__item pager__item--prev"><a class=pager__link href=/posts/20231230p2/ rel=prev><span class=pager__subtitle>«&#8201;上一篇</span><p class=pager__title>人之歌:重读司马迁《史记》·李木生</p></a></div><div class="pager__item pager__item--next"><a class=pager__link href=/posts/20240105/ rel=next><span class=pager__subtitle>下一篇&#8201;»</span><p class=pager__title>Windows 下嵌入式 Python 的安装及配置</p></a></div></nav></div></div><footer class=footer><div class="container footer__container flex"><div class=footer__copyright>&copy; 2023-2026 <a href=https://nucth.github.io/>山水牧人</a>.
+<span class=footer__copyright-credits>基于 <a href=https://gohugo.io/ rel="nofollow noopener" target=_blank>Hugo</a> 引擎和 <a href=https://github.com/Vimux/Mainroad/ rel="nofollow noopener" target=_blank>Mainroad</a> 主题</span></div></div></footer><script type=module defer src=https://static.cloudflareinsights.com/beacon.min.js data-cf-beacon='{"token": "439ee51bc13d4bfc9f671f65fdc42afa"}'></script></div><script async defer src=/js/menu.js></script><script src=/js/mathjax-loader.js></script><script src=/js/search.js></script></body></html>
